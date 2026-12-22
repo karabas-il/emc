@@ -1,0 +1,28 @@
+.ui-dropdownchecklist
+{
+	height: 20px;
+	border: 1px solid #ccc;
+	border-right: 1;
+	background: #fff;
+}
+
+.ui-dropdownchecklist-text
+{
+	font-size: 14px;
+	height: 20px;
+	line-height: 20px;
+	margin-right: 0px; /* background dropdown.png image */
+}
+.ui-dropdownchecklist-hover, .ui-dropdownchecklist-active{	border-color: #000;}
+.ui-dropdownchecklist-dropcontainer{background-color: #fff;	border: 1px solid #999;	width: 200px;}
+.ui-dropdownchecklist-item{	width: 25px;}
+.ui-dropdownchecklist-item-hover{	background-color: #39f;}
+.ui-dropdownchecklist-item-hover .ui-dropdownchecklist-text{	color: green;}
+.ui-dropdownchecklist-group{	font-weight: bold;	font-style: italic;}
+.ui-dropdownchecklist-group.nolabel{	border-bottom: dotted #CCCCCC 1px;}
+.ui-dropdownchecklist-group.nolabel:last-child{	border-bottom: none;}
+.ui-dropdownchecklist-indent{	padding-left: 2px;}
+
+/* РПоправка под актуальную тему */
+.ui-dropdownchecklist-dropcontainer{	background-color: #ebfff0;}
+span.ui-dropdownchecklist:hover{background-color: #ebfff0; }
