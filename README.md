@@ -4,7 +4,8 @@ EMC — веб-программа для ведения таблиц в MySQL н
 
 Этот модуль ставит новую копию EMC на сервер Ubuntu с Apache, PHP и MySQL: создаёт базу, пользователя MySQL, папку сайта и первого администратора.
 
-<img width="1908" height="876" alt="image" src="https://github.com/user-attachments/assets/1083c7b3-430e-4a2c-a806-fc9b41a85466" />
+<img width="1910" height="920" alt="image" src="https://github.com/user-attachments/assets/66c46881-42a7-4055-9294-7577803c4ca4" />
+
 
 
 > **Важно:** программа работает на **PHP 7.4**. Под PHP 8 она пока не запускается (несовместимости в коде), это в планах.
