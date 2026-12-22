@@ -7,6 +7,7 @@ EMC — веб-программа для ведения таблиц в MySQL н
 <img width="1910" height="920" alt="image" src="https://github.com/user-attachments/assets/66c46881-42a7-4055-9294-7577803c4ca4" />
 
 
+<img width="1201" height="823" alt="image" src="https://github.com/user-attachments/assets/5d08242a-20e0-47d6-b670-ff72b313ae1d" />
 
 
 
