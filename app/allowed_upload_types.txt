@@ -1,7 +1,0 @@
-# Allowed upload file types for the "attach" table (one extension per line, lowercase).
-# Lines starting with # are ignored. Anything not listed here is rejected on upload.
-jpg
-jpeg
-png
-gif
-pdf
